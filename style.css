@@ -1,0 +1,46 @@
+body{
+    background-color: #f58302;
+}
+.head{
+    color: #190391;
+}
+
+.head > span{
+    color: red;
+}
+
+#bglime{
+    background-color: lime;
+}
+p{
+    color: #fff;
+}
+p > span{
+    color: rgb(0, 0, 0);
+    font-size: 20px;
+}
+#para{
+    color: green;
+}
+
+ul{
+    color: #fff;
+}
+ul > li:first-child a{
+    color: green;
+    background-color: yellow;
+}
+ul > li:nth-child(2) a{
+    color: rgb(3, 2, 82);
+    background-color: rgb(148, 48, 230);
+}
+ol{
+    color: #420303;
+}
+
+ol > li:nth-child(2) {
+    color: blue;
+}
+ol > li:nth-child(3) {
+    color: red;
+}
